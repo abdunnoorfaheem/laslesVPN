@@ -130,3 +130,54 @@ h1, h2, h3, h4, h5, h6, p{
  /* 4F5665 */
 
 /* purchase section style end */
+/* location section style start */
+#locationPart{
+    padding: 50px 0;
+}
+.locationText{
+    text-align: center;
+}
+.locationText h3{
+    font-size: 24px;
+    font-weight: 700;
+    color: #0B132A;
+    width: 250px;
+    margin: 0 auto;
+    line-height: 24px;
+}
+.locationText p{
+    color: #4F5665;
+    width: 503px;
+    margin: 0 auto;
+    margin-top: 20px;
+    line-height: 27px;
+}
+.locationMap{
+    padding: 25px 0;
+}
+/* location section style end */
+/* company section style start */
+#companyPart{
+    padding: 30px 0;
+}
+/* company section style end  */
+/* footer section style start */
+#footerPart{
+    background: #F8F8F8;
+    padding: 50px 0;
+}
+.footerPortionOne p{
+    width: 320px;
+    padding: 15px 0;
+    line-height: 27px;
+}
+.footerIcon{
+    padding: 10px 0;
+}
+.footerMenu h4{
+    padding-bottom: 20px;
+}
+.footerMenu h6{
+    padding: 10px 0;
+}
+/* footer section style end */
